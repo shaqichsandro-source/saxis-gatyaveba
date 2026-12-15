@@ -1,0 +1,12 @@
+{
+  "name": "saxis-gatyaveba",
+  "version": "1.0.0",
+  "description": "Saxis Gatyaveba — Classic Twitter-inspired social media with Discord Nitro-style customization, thoughts, stories, pictures, and videos.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
